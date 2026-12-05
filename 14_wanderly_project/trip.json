@@ -1,0 +1,288 @@
+
+[
+  {
+    "name": "Romantic Paris Getaway",
+    "destination": "Paris, France",
+    "price": 107900,
+    "duration": "5 Days / 4 Nights",
+    "rating": 4.8,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/338515/pexels-photo-338515.jpeg",
+    "overview": "Experience the magic of Paris with iconic landmarks and romantic streets.",
+    "highlights": ["Eiffel Tower", "Louvre Museum", "Seine River Cruise"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival in Paris", "description": "Hotel check-in and city exploration"},
+      {"day": 2, "title": "Eiffel Tower", "description": "Visit Eiffel Tower and Seine River"},
+      {"day": 3, "title": "Louvre Museum", "description": "Explore famous artworks"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "City Tour"],
+    "exclusions": ["Personal Expenses", "Flight Tickets"],
+    "bestTimeToVisit": "April to June"
+  },
+  {
+    "name": "Bali Tropical Escape",
+    "destination": "Bali, Indonesia",
+    "price": 85900,
+    "duration": "6 Days / 5 Nights",
+    "rating": 4.9,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg",
+    "overview": "Enjoy tropical beaches, beautiful temples and peaceful resorts in Bali.",
+    "highlights": ["Kuta Beach", "Ubud", "Tanah Lot Temple"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Welcome to Bali and hotel check-in"},
+      {"day": 2, "title": "Ubud Tour", "description": "Explore rice terraces and local markets"},
+      {"day": 3, "title": "Beach Day", "description": "Relax at beautiful beaches"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Airport Transfer"],
+    "exclusions": ["Shopping", "Personal Expenses"],
+    "bestTimeToVisit": "April to October"
+  },
+  {
+    "name": "Swiss Alpine Adventure",
+    "destination": "Switzerland",
+    "price": 189900,
+    "duration": "7 Days / 6 Nights",
+    "rating": 4.9,
+    "difficulty": "Medium",
+    "image": "https://images.pexels.com/photos/753325/pexels-photo-753325.jpeg",
+    "overview": "Discover stunning mountains, lakes and scenic Swiss villages.",
+    "highlights": ["Mount Titlis", "Interlaken", "Lake Lucerne"],
+    "itinerary": [
+      {"day": 1, "title": "Zurich Arrival", "description": "Explore Zurich city"},
+      {"day": 2, "title": "Lucerne", "description": "Visit Lake Lucerne"},
+      {"day": 3, "title": "Mount Titlis", "description": "Enjoy mountain views"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Sightseeing"],
+    "exclusions": ["Lunch", "Personal Expenses"],
+    "bestTimeToVisit": "June to September"
+  },
+  {
+    "name": "Dubai Luxury Experience",
+    "destination": "Dubai, UAE",
+    "price": 75900,
+    "duration": "4 Days / 3 Nights",
+    "rating": 4.7,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/2044434/pexels-photo-2044434.jpeg",
+    "overview": "Experience luxury shopping, desert adventures and iconic skyscrapers.",
+    "highlights": ["Burj Khalifa", "Dubai Mall", "Desert Safari"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Hotel check-in"},
+      {"day": 2, "title": "City Tour", "description": "Visit Burj Khalifa and Dubai Mall"},
+      {"day": 3, "title": "Desert Safari", "description": "Enjoy desert adventure"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Desert Safari"],
+    "exclusions": ["Shopping", "Lunch"],
+    "bestTimeToVisit": "November to March"
+  },
+  {
+    "name": "Maldives Island Paradise",
+    "destination": "Maldives",
+    "price": 145000,
+    "duration": "5 Days / 4 Nights",
+    "rating": 5,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/1287460/pexels-photo-1287460.jpeg",
+    "overview": "Relax in beautiful overwater villas and enjoy crystal-clear beaches.",
+    "highlights": ["Water Villas", "Snorkeling", "Sunset Cruise"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Transfer to island resort"},
+      {"day": 2, "title": "Water Activities", "description": "Enjoy snorkeling"},
+      {"day": 3, "title": "Island Tour", "description": "Explore beautiful islands"}
+    ],
+    "inclusions": ["Resort", "Breakfast", "Boat Transfer"],
+    "exclusions": ["Water Sports", "Personal Expenses"],
+    "bestTimeToVisit": "November to April"
+  },
+  {
+    "name": "Tokyo Cultural Discovery",
+    "destination": "Tokyo, Japan",
+    "price": 125000,
+    "duration": "6 Days / 5 Nights",
+    "rating": 4.8,
+    "difficulty": "Medium",
+    "image": "https://images.pexels.com/photos/2506923/pexels-photo-2506923.jpeg",
+    "overview": "Discover Japanese culture, modern technology and traditional temples.",
+    "highlights": ["Mount Fuji", "Shibuya Crossing", "Sensoji Temple"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Explore Tokyo"},
+      {"day": 2, "title": "City Tour", "description": "Visit Shibuya and temples"},
+      {"day": 3, "title": "Mount Fuji", "description": "Enjoy scenic mountain views"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "City Tour"],
+    "exclusions": ["Shopping", "Lunch"],
+    "bestTimeToVisit": "March to May"
+  },
+  {
+    "name": "London Heritage Tour",
+    "destination": "London, UK",
+    "price": 139000,
+    "duration": "5 Days / 4 Nights",
+    "rating": 4.7,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg",
+    "overview": "Explore historic landmarks, royal palaces and famous London streets.",
+    "highlights": ["Big Ben", "London Eye", "Buckingham Palace"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Hotel check-in"},
+      {"day": 2, "title": "Westminster", "description": "Visit Big Ben and London Eye"},
+      {"day": 3, "title": "Royal London", "description": "Explore Buckingham Palace"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "City Tour"],
+    "exclusions": ["Flight", "Personal Expenses"],
+    "bestTimeToVisit": "May to September"
+  },
+  {
+    "name": "Rome Historical Journey",
+    "destination": "Rome, Italy",
+    "price": 99900,
+    "duration": "5 Days / 4 Nights",
+    "rating": 4.8,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/532263/pexels-photo-532263.jpeg",
+    "overview": "Experience ancient Roman history, architecture and authentic Italian food.",
+    "highlights": ["Colosseum", "Trevi Fountain", "Vatican City"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Explore Rome"},
+      {"day": 2, "title": "Ancient Rome", "description": "Visit Colosseum"},
+      {"day": 3, "title": "Vatican", "description": "Discover Vatican City"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Guided Tour"],
+    "exclusions": ["Personal Expenses", "Lunch"],
+    "bestTimeToVisit": "April to June"
+  },
+  {
+    "name": "New York City Explorer",
+    "destination": "New York, USA",
+    "price": 159000,
+    "duration": "6 Days / 5 Nights",
+    "rating": 4.8,
+    "difficulty": "Medium",
+    "image": "https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg",
+    "overview": "Explore the exciting city of New York and its famous attractions.",
+    "highlights": ["Statue of Liberty", "Times Square", "Central Park"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Explore Manhattan"},
+      {"day": 2, "title": "Statue of Liberty", "description": "Visit Liberty Island"},
+      {"day": 3, "title": "Central Park", "description": "Enjoy the famous park"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "City Tour"],
+    "exclusions": ["Shopping", "Personal Expenses"],
+    "bestTimeToVisit": "April to June"
+  },
+  {
+    "name": "Santorini Romantic Escape",
+    "destination": "Santorini, Greece",
+    "price": 119000,
+    "duration": "5 Days / 4 Nights",
+    "rating": 4.9,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/1010657/pexels-photo-1010657.jpeg",
+    "overview": "Enjoy whitewashed villages, blue domes and stunning Mediterranean sunsets.",
+    "highlights": ["Oia Village", "Blue Dome Churches", "Red Beach"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Check into your hotel"},
+      {"day": 2, "title": "Oia Village", "description": "Explore beautiful streets"},
+      {"day": 3, "title": "Beach Day", "description": "Relax at Red Beach"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Island Tour"],
+    "exclusions": ["Flight", "Personal Expenses"],
+    "bestTimeToVisit": "May to October"
+  },
+  {
+    "name": "Kerala Nature Retreat",
+    "destination": "Kerala, India",
+    "price": 32900,
+    "duration": "5 Days / 4 Nights",
+    "rating": 4.7,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/962464/pexels-photo-962464.jpeg",
+    "overview": "Enjoy peaceful backwaters, green tea gardens and beautiful hill stations.",
+    "highlights": ["Munnar", "Alleppey Backwaters", "Tea Gardens"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Travel to Munnar"},
+      {"day": 2, "title": "Tea Gardens", "description": "Explore tea plantations"},
+      {"day": 3, "title": "Alleppey", "description": "Enjoy backwater cruise"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Houseboat"],
+    "exclusions": ["Personal Expenses", "Lunch"],
+    "bestTimeToVisit": "September to March"
+  },
+  {
+    "name": "Goa Beach Holiday",
+    "destination": "Goa, India",
+    "price": 24900,
+    "duration": "4 Days / 3 Nights",
+    "rating": 4.6,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg",
+    "overview": "Enjoy sunny beaches, water activities and beautiful coastal views.",
+    "highlights": ["Baga Beach", "Fort Aguada", "Calangute Beach"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Hotel check-in"},
+      {"day": 2, "title": "North Goa", "description": "Visit famous beaches"},
+      {"day": 3, "title": "South Goa", "description": "Explore forts and beaches"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Sightseeing"],
+    "exclusions": ["Water Sports", "Personal Expenses"],
+    "bestTimeToVisit": "November to February"
+  },
+  {
+    "name": "Manali Mountain Escape",
+    "destination": "Manali, India",
+    "price": 28900,
+    "duration": "5 Days / 4 Nights",
+    "rating": 4.7,
+    "difficulty": "Medium",
+    "image": "https://images.pexels.com/photos/1366919/pexels-photo-1366919.jpeg",
+    "overview": "Discover snow-covered mountains, valleys and adventure activities.",
+    "highlights": ["Solang Valley", "Rohtang Pass", "Hadimba Temple"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Explore Manali town"},
+      {"day": 2, "title": "Solang Valley", "description": "Enjoy mountain activities"},
+      {"day": 3, "title": "Local Sightseeing", "description": "Visit Hadimba Temple"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Local Tour"],
+    "exclusions": ["Adventure Activities", "Personal Expenses"],
+    "bestTimeToVisit": "March to June"
+  },
+  {
+    "name": "Singapore City Adventure",
+    "destination": "Singapore",
+    "price": 89900,
+    "duration": "5 Days / 4 Nights",
+    "rating": 4.8,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/3152127/pexels-photo-3152127.jpeg",
+    "overview": "Experience futuristic attractions, beautiful gardens and vibrant city life.",
+    "highlights": ["Marina Bay Sands", "Gardens by the Bay", "Sentosa Island"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Explore Singapore city"},
+      {"day": 2, "title": "Marina Bay", "description": "Visit Marina Bay Sands"},
+      {"day": 3, "title": "Sentosa", "description": "Enjoy Sentosa attractions"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "City Tour"],
+    "exclusions": ["Shopping", "Personal Expenses"],
+    "bestTimeToVisit": "February to April"
+  },
+  {
+    "name": "Istanbul Cultural Escape",
+    "destination": "Istanbul, Turkey",
+    "price": 79900,
+    "duration": "5 Days / 4 Nights",
+    "rating": 4.7,
+    "difficulty": "Easy",
+    "image": "https://images.pexels.com/photos/1549326/pexels-photo-1549326.jpeg",
+    "overview": "Discover historic mosques, colorful bazaars and beautiful Bosphorus views.",
+    "highlights": ["Hagia Sophia", "Blue Mosque", "Grand Bazaar"],
+    "itinerary": [
+      {"day": 1, "title": "Arrival", "description": "Explore Istanbul"},
+      {"day": 2, "title": "Historic Tour", "description": "Visit Hagia Sophia"},
+      {"day": 3, "title": "Grand Bazaar", "description": "Explore local markets"}
+    ],
+    "inclusions": ["Hotel", "Breakfast", "Guided Tour"],
+    "exclusions": ["Shopping", "Personal Expenses"],
+    "bestTimeToVisit": "April to May"
+  }
+]
