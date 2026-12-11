@@ -30,6 +30,11 @@ const tripSchema = new mongoose.Schema(
       type: String,
       required: true,
     },
+    images: [
+      {
+        type: String,
+      },
+    ],
     overview: {
       type: String,
       required: true,
