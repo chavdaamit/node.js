@@ -2,6 +2,7 @@ import Booking from "../model/Booking.js";
 import Trip from "../model/Trips.js";
 import httpError from "../middleware/httpError.js";
 
+// Add Booking
 const addBooking = async (req, res, next) => {
   try {
     const {
@@ -44,4 +45,22 @@ const addBooking = async (req, res, next) => {
   }
 };
 
-export { addBooking };
+// Get My Bookings
+const getMyBookings = async (req, res, next) => {
+  try {
+    const { email } = req.params;
+
+    const bookings = await Booking.find({ email })
+      .populate("tripId")
+      .sort({ createdAt: -1 });
+
+    res.status(200).json({
+      success: true,
+      bookings,
+    });
+  } catch (error) {
+    next(new httpError(error.message, 500));
+  }
+};
+
+export { addBooking, getMyBookings };
