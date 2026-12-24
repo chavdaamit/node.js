@@ -1,55 +1,67 @@
-  import express from "express";
-  import cors from "cors";
-  import httpError from "./middleware/httpError.js";
-  import connectDb from "./config/db.js";
-  import dotenv from "dotenv";
-  import router from "./routes/tripRoutes.js";
+import express from "express";
+import cors from "cors";
+import httpError from "./middleware/httpError.js";
+import connectDb from "./config/db.js";
+import dotenv from "dotenv";
 
-  dotenv.config({ path: "./.env" });
-  const app = express();
+import router from "./routes/tripRoutes.js";
+import bookingRouter from "./routes/bookingRoutes.js";
 
-  app.use(cors());
-  app.use(express.json());
+dotenv.config({ path: "./.env" });
 
-  app.use("/trips", router);
+const app = express();
 
-  app.use("/", (req, res) => {
-    res.send("hello form server");
-  });
+app.use(cors());
+app.use(express.json());
 
-  app.use((req, res, next) => {
-    return next(new httpError("request routes not found"));
-  });
+// Trip Routes
+app.use("/trips", router);
 
-  app.use((error, req, res, next) => {
-    if (res.headersSent) {
-      return next(new httpError(error.message));
-    }
-    res
-      .status(error.Statuscode || 500)
-      .json({ message: error.message || "internal server error" });
-  });
+// Booking Routes
+app.use("/booking", bookingRouter);
 
-  const port = 5000;
+// Home Route
+app.get("/", (req, res) => {
+  res.send("hello from server");
+});
 
-  async function serverstart() {
-    try {
-      const connect = await connectDb();
+// Not Found Middleware
+app.use((req, res, next) => {
+  return next(new httpError("request routes not found", 404));
+});
 
-      if (!connect) {
-        throw new Error("faild to connectDb");
-      }
-
-      app.listen(port, (err) => {
-        if (err) {
-          console.log(err.message);
-        }
-        console.log(`server running on form port ${port}`);
-      });
-    } catch (error) {
-      console.log(error.message);
-      process.exit(1);
-    }
+// Error Handling Middleware
+app.use((error, req, res, next) => {
+  if (res.headersSent) {
+    return next(error);
   }
 
-  serverstart();
+  res
+    .status(error.Statuscode || 500)
+    .json({ message: error.message || "internal server error" });
+});
+
+const port = 5000;
+
+async function serverstart() {
+  try {
+    const connect = await connectDb();
+
+    if (!connect) {
+      throw new Error("failed to connectDb");
+    }
+
+    app.listen(port, (err) => {
+      if (err) {
+        console.log(err.message);
+      }
+
+      console.log(`server running on port ${port}`);
+    });
+  } catch (error) {
+    console.log(error.message);
+    process.exit(1);
+  }
+}
+
+serverstart();
