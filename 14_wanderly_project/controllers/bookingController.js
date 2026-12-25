@@ -33,12 +33,24 @@ const addBooking = async (req, res, next) => {
       specialRequest,
     });
 
+    // Save in MongoDB
     await newBooking.save();
 
+    // Send MongoDB Booking ID to Frontend
     res.status(201).json({
       success: true,
       message: "Booking successfully",
-      newBooking,
+
+      booking: {
+        _id: newBooking._id,
+        tripId: newBooking.tripId,
+        fullName: newBooking.fullName,
+        email: newBooking.email,
+        mobile: newBooking.mobile,
+        travelers: newBooking.travelers,
+        travelDate: newBooking.travelDate,
+        specialRequest: newBooking.specialRequest,
+      },
     });
   } catch (error) {
     next(new httpError(error.message, 500));
